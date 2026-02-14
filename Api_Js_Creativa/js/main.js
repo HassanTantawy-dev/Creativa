@@ -57,7 +57,7 @@
         <h4>${Mohamed[i].title}</h4>
         <h4>${Mohamed[i].brand}</h4>
         <h4>${Mohamed[i].category}</h4>
-        <h6>${Mohamed[i].price}</h6>
+        <h6>${Mohamed[i].price}$</h6>
         <h6>${Mohamed[i].id}</h6>
         </div>                
         `;
